@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Reva Amelia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/custom.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+</head>
+
+<body data-page="about" class="bg-brand-gradient theme-text font-sora min-h-screen">
+
+  <div id="progressBar"></div>
+  <div id="loader">
+    <div class="spinner"></div>
+    <h2>Loading...</h2>
+  </div>
+  <div id="cursorGlow"></div>
+
+  
+  <header class="fixed top-0 left-0 w-full z-50 bg-slate-950/70 backdrop-blur transition-all">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-cyan-400">RA.</a>
+
+      <nav class="hidden md:block">
+        <ul class="flex gap-8 text-slate-300">
+          <li><a href="index.html" data-page="home" class="hover:text-cyan-400 transition">Home</a></li>
+          <li><a href="about.html" data-page="about" class="hover:text-cyan-400 transition">About</a></li>
+          <li><a href="projects.html" data-page="projects" class="hover:text-cyan-400 transition">Projects</a></li>
+          <li><a href="index.html#contact" data-page="home" class="hover:text-cyan-400 transition">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="themeBtn" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-cyan-500 transition">🌙</button>
+        <button id="menuButton" class="md:hidden w-9 h-9 rounded-full bg-slate-800 hover:bg-cyan-500 transition">☰</button>
+      </div>
+    </div>
+
+    <ul id="mobileMenu" class="hidden md:hidden flex flex-col gap-4 px-6 pb-6 text-slate-300">
+      <li><a href="index.html" class="hover:text-cyan-400 transition">Home</a></li>
+      <li><a href="about.html" class="hover:text-cyan-400 transition">About</a></li>
+      <li><a href="projects.html" class="hover:text-cyan-400 transition">Projects</a></li>
+      <li><a href="index.html#contact" class="hover:text-cyan-400 transition">Contact</a></li>
+    </ul>
+  </header>
+
+ 
+  <section class="pt-36 pb-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="text-cyan-400 font-semibold tracking-wide">ABOUT ME</p>
+        <h2 class="text-3xl font-bold mt-2">Tentang Saya</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right" class="flex justify-center">
+          <img src="images/profile.png" alt="About Me" class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-3xl">
+        </div>
+
+        <div data-aos="fade-left">
+          <h3 class="text-2xl font-semibold mb-4">Halo, Saya Reva Amelia</h3>
+          <p class="text-slate-300 mb-4 leading-relaxed">
+            Saya adalah mahasiswa Program Studi Teknologi Rekayasa Perangkat
+            Lunak di Politeknik Negeri Bali dan aktif sebagai anggota UKM
+            Web Developer.
+          </p>
+          <p class="text-slate-300 mb-8 leading-relaxed">
+            Saya memiliki ketertarikan dalam pengembangan website, UI/UX
+            Design, serta teknologi frontend menggunakan HTML, CSS,
+            Tailwind CSS, dan JavaScript.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="info-card bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-cyan-500 transition">
+              <h4 class="text-cyan-400 font-semibold mb-1">Pendidikan</h4>
+              <span class="block text-slate-200 font-medium">Politeknik Negeri Bali</span>
+              <p class="text-slate-400 text-sm mt-1">D4 Teknologi Rekayasa Perangkat Lunak</p>
+            </div>
+            <div class="info-card bg-slate-900 rounded-2xl p-5 border border-slate-800 hover:border-cyan-500 transition">
+              <h4 class="text-cyan-400 font-semibold mb-1">Organisasi</h4>
+              <span class="block text-slate-200 font-medium">UKM Web Developer</span>
+              <p class="text-slate-400 text-sm mt-1">Aktif mengikuti pelatihan Web Development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="text-cyan-400 font-semibold tracking-wide">MY SKILLS</p>
+        <h2 class="text-3xl font-bold mt-2">Tech Stack</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="skill-card bg-slate-900 rounded-2xl p-6 text-center border border-slate-800 hover:border-cyan-500 transition" data-aos="zoom-in">
+          <h3 class="text-lg font-semibold mb-2">HTML5</h3>
+          <p class="text-slate-400 text-sm">Semantic HTML dan struktur website modern.</p>
+        </div>
+        <div class="skill-card bg-slate-900 rounded-2xl p-6 text-center border border-slate-800 hover:border-cyan-500 transition" data-aos="zoom-in">
+          <h3 class="text-lg font-semibold mb-2">CSS3</h3>
+          <p class="text-slate-400 text-sm">Responsive layout menggunakan Flexbox dan Grid.</p>
+        </div>
+        <div class="skill-card bg-slate-900 rounded-2xl p-6 text-center border border-slate-800 hover:border-cyan-500 transition" data-aos="zoom-in">
+          <h3 class="text-lg font-semibold mb-2">Tailwind CSS</h3>
+          <p class="text-slate-400 text-sm">Utility-first CSS Framework.</p>
+        </div>
+        <div class="skill-card bg-slate-900 rounded-2xl p-6 text-center border border-slate-800 hover:border-cyan-500 transition" data-aos="zoom-in">
+          <h3 class="text-lg font-semibold mb-2">JavaScript</h3>
+          <p class="text-slate-400 text-sm">Membuat website lebih interaktif.</p>
+        </div>
+        <div class="skill-card bg-slate-900 rounded-2xl p-6 text-center border border-slate-800 hover:border-cyan-500 transition" data-aos="zoom-in">
+          <h3 class="text-lg font-semibold mb-2">Figma</h3>
+          <p class="text-slate-400 text-sm">Mendesain tampilan UI sebelum coding.</p>
+        </div>
+        <div class="skill-card bg-slate-900 rounded-2xl p-6 text-center border border-slate-800 hover:border-cyan-500 transition" data-aos="zoom-in">
+          <h3 class="text-lg font-semibold mb-2">Git &amp; GitHub</h3>
+          <p class="text-slate-400 text-sm">Version Control dan Deployment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="text-cyan-400 font-semibold tracking-wide">EXPERIENCE</p>
+        <h2 class="text-3xl font-bold mt-2">My Journey</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="timeline-card bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-cyan-500 transition">
+          <h3 class="text-cyan-400 font-semibold mb-2">2024</h3>
+          <p class="text-slate-300 text-sm">Memulai belajar Web Development.</p>
+        </div>
+        <div class="timeline-card bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-cyan-500 transition">
+          <h3 class="text-cyan-400 font-semibold mb-2">2025</h3>
+          <p class="text-slate-300 text-sm">Bergabung dengan UKM Web Developer dan aktif mengikuti pelatihan.</p>
+        </div>
+        <div class="timeline-card bg-slate-900 rounded-2xl p-6 border border-slate-800 hover:border-cyan-500 transition">
+          <h3 class="text-cyan-400 font-semibold mb-2">2026</h3>
+          <p class="text-slate-300 text-sm">Menjadi peserta Computer Club Digital Talent 2026.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="py-8 px-6 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto text-center text-slate-400 text-sm">
+      © <span id="footerYear"></span> Reva Amelia • Web Developer Portfolio
+    </div>
+  </footer>
+
+  <button id="topBtn" class="hidden fixed bottom-6 right-6 w-11 h-11 rounded-full bg-cyan-500 hover:bg-cyan-600 text-white items-center justify-center shadow-lg transition">↑</button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
